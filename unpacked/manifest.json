@@ -1,0 +1,30 @@
+{
+  "model": "X-S1",
+  "slug": "x-s1",
+  "processor": "Unknown",
+  "file": "FPUPDATE.DAT",
+  "version": "1.02",
+  "kind": 4,
+  "status": "CFW-FULL",
+  "sha256": "049e1b5e726cce2e96a780caeb6da9f0f9f8b25dc5378c251a3cac4631ad163f",
+  "streams": [
+    {
+      "file": "stream_00_0xcc25c.bin",
+      "offsetHex": "0xcc25c",
+      "wordBits": 32,
+      "baseHex": "0x5a4400",
+      "entryHex": "0x5dfe74",
+      "gzName": "stream_00_0xcc25c.c.gz",
+      "funcs": 1
+    },
+    {
+      "file": "stream_01_0x1c425c.bin",
+      "offsetHex": "0x1c425c",
+      "wordBits": 32,
+      "baseHex": "0xde4000",
+      "entryHex": "0xf065e0",
+      "gzName": "stream_01_0x1c425c.c.gz",
+      "funcs": 1
+    }
+  ]
+}
