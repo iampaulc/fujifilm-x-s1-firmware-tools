@@ -2,7 +2,6 @@
 
 Reverse engineering, unpacking, and **Ghidra 12.2 C decompilation (2 functions)** for the **Fujifilm X-S1** (Unknown, Type 4) — powered by **[open-camera-firmware](https://github.com/iampaulc/open-camera-firmware)** (`open-camera-firmware.mjs`).
 
-> **No proprietary firmware binaries are hosted in this repository.** Bring your own official `.DAT` update file.
 
 ## Highlights
 
